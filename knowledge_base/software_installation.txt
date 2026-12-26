@@ -1,0 +1,58 @@
+INTELLIDESK AI - SAMPLE COMPANY KNOWLEDGE BASE
+
+Company: NovaTech Solutions (Fictional Company)
+Document: Software Installation Guide
+Document ID: IT-KB-003
+Version: 1.0
+
+PURPOSE
+
+This document helps employees install approved
+software on company laptops.
+
+APPROVED SOFTWARE
+
+1. Microsoft Teams
+2. Microsoft Office
+3. Visual Studio Code
+4. Python
+5. Google Chrome
+6. Adobe Acrobat Reader
+
+SOFTWARE INSTALLATION PROCEDURE
+
+1. Open the company Software Center.
+2. Search for the required software.
+3. Select the approved software.
+4. Click Install.
+5. Wait for the installation to complete.
+6. Restart the laptop if required.
+
+UNAPPROVED SOFTWARE
+
+If the required software is not available in
+the Software Center:
+
+1. Raise an IT support ticket.
+2. Mention the software name and business purpose.
+3. Obtain approval from your reporting manager.
+4. Wait for the IT team to review the request.
+
+The standard processing time is 2 business days.
+
+SECURITY RULES
+
+1. Do not download software from unknown websites.
+2. Do not install pirated software.
+3. Do not disable antivirus software.
+4. Do not bypass administrator restrictions.
+
+ESCALATION PROCEDURE
+
+If software installation fails, raise an IT
+support ticket with the software name and
+error message.
+
+Category: Software Installation
+Priority: Low
+Support Team: Desktop Support

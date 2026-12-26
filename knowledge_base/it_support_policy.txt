@@ -1,0 +1,76 @@
+INTELLIDESK AI - SAMPLE COMPANY KNOWLEDGE BASE
+
+Company: NovaTech Solutions (Fictional Company)
+Document: IT Support Policy
+Document ID: IT-KB-005
+Version: 1.0
+
+PURPOSE
+
+This document explains how employees can request
+IT support and how IT issues are handled.
+
+IT SUPPORT WORKING HOURS
+
+Monday to Friday
+9:00 AM to 6:00 PM IST
+
+Emergency security support is available 24/7.
+
+SUPPORT TICKET PROCEDURE
+
+1. Open the company IT support portal.
+2. Select the appropriate issue category.
+3. Enter a short description of the problem.
+4. Provide the error message, if available.
+5. Mention troubleshooting steps already performed.
+6. Submit the ticket.
+7. Save the ticket reference number.
+
+TICKET PRIORITY AND RESPONSE TIME
+
+Critical:
+Major system outage or security incident.
+Initial response time: 30 minutes.
+
+High:
+Multiple employees affected or critical work blocked.
+Initial response time: 2 hours.
+
+Medium:
+Individual employee unable to perform normal work.
+Initial response time: 4 business hours.
+
+Low:
+Software requests or general IT questions.
+Initial response time: 1 business day.
+
+SUPPORT TEAMS
+
+Network Operations:
+VPN, Wi-Fi and internet connectivity issues.
+
+Identity and Access Management:
+Password reset, account lockout and access issues.
+
+Desktop Support:
+Laptop problems and software installation.
+
+IT Security:
+Phishing emails, malware and security incidents.
+
+SECURITY AND PRIVACY RULES
+
+1. Never share passwords or MFA codes.
+2. Never include confidential information in tickets.
+3. Report suspicious emails immediately.
+4. Do not attempt unauthorized system changes.
+
+ESCALATION PROCEDURE
+
+If the IT team does not respond within the
+specified response time, escalate the ticket
+to the IT Service Desk Manager.
+
+Employees should provide their existing ticket
+reference number when requesting an update.

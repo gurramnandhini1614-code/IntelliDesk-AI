@@ -1,0 +1,64 @@
+INTELLIDESK AI - SAMPLE COMPANY KNOWLEDGE BASE
+
+Company: NovaTech Solutions (Fictional Company)
+Document: Wi-Fi Troubleshooting Guide
+Document ID: IT-KB-004
+Version: 1.0
+
+PURPOSE
+
+This document helps employees resolve Wi-Fi
+and internet connectivity problems.
+
+COMMON WI-FI PROBLEMS
+
+1. Unable to connect to Wi-Fi.
+2. Slow internet connection.
+3. Frequent Wi-Fi disconnections.
+4. Connected to Wi-Fi but no internet access.
+
+COMPANY WI-FI NETWORKS
+
+Employee Network: NovaTech-Employee
+Guest Network: NovaTech-Guest
+
+Employees must use the employee network
+for official work.
+
+TROUBLESHOOTING PROCEDURE
+
+1. Check whether Wi-Fi is enabled.
+2. Ensure airplane mode is turned off.
+3. Disconnect and reconnect to the Wi-Fi network.
+4. Verify that the correct network is selected.
+5. Restart the laptop.
+6. Check whether other employees are facing
+   the same issue.
+
+SECURITY RULES
+
+1. Do not connect to unknown Wi-Fi networks.
+2. Do not share company Wi-Fi credentials.
+3. Do not change company network settings
+   without IT approval.
+4. Use the company-approved VPN when working
+   remotely.
+
+ESCALATION PROCEDURE
+
+If the Wi-Fi issue continues after 15 minutes
+of troubleshooting, raise an IT support ticket.
+
+Include the following details:
+
+1. Office location.
+2. Wi-Fi network name.
+3. Error message.
+4. Troubleshooting steps already performed.
+
+Category: Network Connectivity
+Priority: Medium
+Support Team: Network Operations
+
+If multiple employees are affected, report
+the issue immediately as a High priority ticket.

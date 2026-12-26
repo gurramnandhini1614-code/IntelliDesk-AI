@@ -1,0 +1,37 @@
+INTELLIDESK AI - SAMPLE COMPANY KNOWLEDGE BASE
+
+Company: NovaTech Solutions (Fictional Company)
+Document: VPN Troubleshooting Guide
+Document ID: IT-KB-001
+Version: 1.0
+
+PURPOSE
+
+This document helps employees resolve common VPN connection problems.
+
+VPN CONNECTION TROUBLESHOOTING
+
+1. Check whether your internet connection is working.
+2. Open the company-approved VPN application.
+3. Verify that your employee username is correct.
+4. Complete multi-factor authentication (MFA).
+5. Disconnect and reconnect the VPN.
+6. Restart your laptop if the issue continues.
+
+VPN ACCESS POLICY
+
+Employees must use company-approved VPN software.
+Employees must never share passwords or MFA codes.
+Personal VPN applications must not be used to access company systems.
+
+ESCALATION PROCEDURE
+
+If the VPN issue continues after troubleshooting,
+raise an IT support ticket.
+
+Category: Network and VPN
+Priority: Medium
+Support Team: Network Operations
+
+For suspected security incidents, contact the IT
+Security Team immediately.
