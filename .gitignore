@@ -22,3 +22,5 @@ chroma_db/
 # Logs and test cache
 *.log
 .pytest_cache/
+
+chroma_db/
